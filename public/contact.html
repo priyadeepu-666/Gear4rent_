@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Gear4Rent</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">G4</div>
+                <div class="logo-text">
+                    <h1>Gear<span>4</span>Rent</h1>
+                    <p>Student Laptop Rental</p>
+                </div>
+            </div>
+
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="features.html">Features</a>
+                <a href="login.html" class="get-started-btn">Get Started</a>
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="contact-hero-container">
+            <h1>Get Your <span>Dream Laptop</span></h1>
+            <p>Fill the form below and we'll contact you within 30 minutes</p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-card">
+                    <h2>Let's Talk</h2>
+                    <p>Have questions about our laptops or rental plans? We're here to help!</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 80193 12628</p>
+                                <p class="info-small">Mon-Sat, 9am-8pm</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@gear4rent.com</p>
+                                <p class="info-small">24/7 Support</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Tech Park, Bangalore</p>
+                                <p class="info-small">By appointment only</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-card">
+                    <div class="form-header">
+                        <h3>Rent a Laptop</h3>
+                        <p>Fill the form to get started</p>
+                    </div>
+
+                    <form id="contactForm">
+                        <!-- Selected Laptop Display (hidden by default) -->
+                        <div class="selected-laptop" id="selectedLaptopDisplay" style="display: none;">
+                            <span class="selected-label">Selected Laptop:</span>
+                            <span class="selected-value" id="selectedLaptopValue"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">College Email *</label>
+                                <input type="email" id="email" class="form-control" placeholder="Enter your college email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" class="form-control" placeholder="Enter your city" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="laptop">Select Laptop *</label>
+                            <select id="laptop" class="form-control" required>
+                                <option value="">Choose a laptop</option>
+                                <option value="MacBook Pro M2">MacBook Pro M2 (16GB • 512GB) - ₹1,200/mo</option>
+                                <option value="Dell XPS 15">Dell XPS 15 (32GB • 1TB) - ₹1,800/mo</option>
+                                <option value="ASUS Vivobook">ASUS Vivobook (16GB • 512GB) - ₹999/mo</option>
+                                <option value="HP Spectre">HP Spectre x360 - ₹1,500/mo</option>
+                                <option value="Lenovo ThinkPad">Lenovo ThinkPad - ₹1,100/mo</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="rentalDuration">Rental Duration</label>
+                            <select id="rentalDuration" class="form-control">
+                                <option value="1">1 Month</option>
+                                <option value="3" selected>3 Months (Recommended)</option>
+                                <option value="6">6 Months</option>
+                                <option value="12">12 Months (Best Value)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Requirements (Optional)</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Tell us about your specific requirements..."></textarea>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></label>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            Submit Request 🚀
+                        </button>
+                        <script>
+                            <a href="laptops.html"></a>
+                        </script>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about renting</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does laptop rental work?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simply fill the contact form, choose your laptop, and we'll deliver it to your doorstep. The rental includes free setup and 24/7 support.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the minimum rental period?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can rent for as little as 1 month. However, longer rentals (3, 6, 12 months) come with significant discounts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a security deposit?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, a refundable security deposit is required. The amount varies by laptop model but starts at ₹5,000.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide student discounts?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Students get an additional 10% discount on all rental plans with valid college ID.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Gear<span>4</span>Rent</h3>
+        <p>© 2026. Built for students, by students.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- External JavaScript -->
+    <!-- Firebase SDKs (Contact page only) -->
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+
+</body>
+</html>

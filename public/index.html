@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gear4Rent - Student Laptop Rental</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">G4</div>
+                <div class="logo-text">
+                    <h1>Gear<span>4</span>Rent</h1>
+                    <p>Student Laptop Rental</p>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+<div>
+
+</div>
+<nav class="nav-menu" id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    
+    <a href="login1.html" class="get-started-btn">Get Started</a>
+</nav>
+
+
+             
+        
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div>
+                <div class="hero-badge">
+                    <i class="fa-solid fa-graduation-cap"></i> 10% Student Discount
+                </div>
+                <h2>Rent High-Performance <span>Laptops</span></h2>
+                <p>Starting ₹499/month for coding, design & academics. Premium laptops for ambitious students.</p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn-secondary">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>MacBook Pro M2</h3>
+                <p>16GB • 512GB SSD</p>
+                <div class="price">₹1,200 <small>/month</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="section-title">
+            <h2>Why Gear4Rent?</h2>
+            <p>Everything students need for academic success</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-shield-check"></i>
+                </div>
+                <h3>Student Verified</h3>
+                <p>College ID verification for fair pricing and exclusive student benefits</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-truck"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>24hr delivery in 50+ cities with free setup assistance</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-calendar"></i>
+                </div>
+                <h3>Flexible Plans</h3>
+                <p>1, 3, 6, 12 month options. Cancel anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="laptops" class="laptops">
+        <div class="laptops-container">
+            <div class="section-title">
+                <h2>Choose Your Laptop</h2>
+                <p>Premium machines tailored for students</p>
+            </div>
+            <div class="laptops-grid">
+                <div class="laptop-card">
+                    <div class="laptop-header mac">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h3>MacBook Pro M2</h3>
+                        <p>16GB • 512GB SSD</p>
+                    </div>
+                    <div class="laptop-body">
+                        <div class="laptop-price">₹1,200/mo</div>
+                       <a href="contact.html?laptop=MacBook Pro M2" class="rent-btn">Rent Now</a>
+                    </div>
+                </div>
+
+                <div class="laptop-card">
+                    <div class="laptop-header dell">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Dell XPS 15</h3>
+                        <p>32GB • 1TB SSD</p>
+                    </div>
+                    <div class="laptop-body">
+                        <div class="laptop-price">₹1,800/mo</div>
+                       <a href="contact.html?laptop=Dell XPS 15" class="rent-btn">Rent Now</a>
+                    </div>
+                </div>
+
+                <div class="laptop-card">
+                    <div class="laptop-header asus">
+                        <i class="fa-solid fa-paint-brush"></i>
+                        <h3>ASUS Vivobook</h3>
+                        <p>16GB • 512GB SSD</p>
+                    </div>
+                    <div class="laptop-body">
+                        <div class="laptop-price">₹999/mo</div>
+                        <a href="contact.html?laptop=ASUS Vivobook" class="rent-btn">Rent Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+
+            <div class="contact-info">
+                <a href="#" class="whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> +91 8019312628
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-envelope"></i> hello@gear4rent.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>Gear<span>4</span>Rent</h3>
+        <p>© 2026. Built for students, by students.</p>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">Form submitted successfully! We'll contact you soon.</div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+   
+  
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Gear4Rent</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="auth-logo">
+                Gear<span>4</span>Rent
+            </div>
+            <h2>Create Account 🚀</h2>
+            
+            <div class="error-message" id="errorMsg"></div>
+            <div class="success-message" id="successMsg"></div>
+            
+            <form id="registerForm">
+                <input type="text" id="fullName" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="College Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                
+                <!-- Password Strength Indicator -->
+                <div class="password-strength">
+                    <div class="strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="strength-text" id="strengthText">Enter password</div>
+                
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                <button type="submit" id="registerBtn">Register</button>
+            </form>
+
+            <div class="auth-footer">
+                Already have an account? <a href="login1.html">Login Here</a>
+            </div>
+        </div>
+    </div>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<!-- 2. Firestore -->
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+<!-- 3. Auth -->
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
